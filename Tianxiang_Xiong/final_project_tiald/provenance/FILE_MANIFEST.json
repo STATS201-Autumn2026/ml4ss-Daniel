@@ -1,0 +1,282 @@
+[
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/.gitignore",
+    "bytes": 140,
+    "encoding": "utf-8",
+    "git_sha": "d644e83fa1e165a87021607de33f540fc8e624a2",
+    "sha256": "37922564dc62f231e598e113ab0a75a1617b2e0fd46cf521d9593d376cfebaf0"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/docs/ai_use.md",
+    "bytes": 1450,
+    "encoding": "utf-8",
+    "git_sha": "a2576b77c669bb10932feb5832387b19dd5fc03c",
+    "sha256": "cd04e27965b105cc23eadc426be501e6b7fd7cd160b4eabc47ac6ca874436afd"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/docs/experiment_design.md",
+    "bytes": 3620,
+    "encoding": "utf-8",
+    "git_sha": "730b43c72dcdd4e398d879ca850529ff8a0a87e8",
+    "sha256": "7e130c1cb3d73cd933fd3cee9541f1521d93eb565c78714cec3e45bb9080b01a"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/docs/references.md",
+    "bytes": 3288,
+    "encoding": "utf-8",
+    "git_sha": "c1130585677b5bb5928084723608666f3cd9026d",
+    "sha256": "c73b5aa39c84b7e3af70834e21355679f232543ea4e3e11b25b0d2ca3ae7cca9"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/download_inputs.py",
+    "bytes": 2889,
+    "encoding": "utf-8",
+    "git_sha": "9464fab22aaac67cf1d864918494588d953dd2ee",
+    "sha256": "1466679f140ff62aaef7036a0e849c486984b7b6d8c23c0d62567e5d7a04aa38"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/figures/Figure_3_ML_Methodology.pdf",
+    "bytes": 19924,
+    "encoding": "base64",
+    "git_sha": "0b78201a2df1e85597d1e50a6985fcb1e5e7c57d",
+    "sha256": "e1b3bea796af7fb4aef6a31e217cd6b2a6b88c55662894c4cd3545d3bd2643fa"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/figures/Figure_3_ML_Methodology.png",
+    "bytes": 150441,
+    "encoding": "base64",
+    "git_sha": "0be0831b4a6b01bf774792a2222a76dbdb7de5f5",
+    "sha256": "6a6903f6c132aa32587a16d9dc2f5056bb1e0ac8b6ef34f81a02f4361bc12b7c"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/figures/Figure_3_ML_Methodology.svg",
+    "bytes": 5871,
+    "encoding": "utf-8",
+    "git_sha": "9c194de7fb003edc84329285e18383dcbc8ef5b9",
+    "sha256": "6fa7ebdba693f92103f7fbef40bcbfdbeab78b235b764aa6ebd4fb38b06c180c"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/figures/Figure_4_Initial_Findings.pdf",
+    "bytes": 26180,
+    "encoding": "base64",
+    "git_sha": "732269b28a5ef5636eb4281d98cdbfb8a5f67db3",
+    "sha256": "b905e3983959f0cd9ec93c57c3876b553ed4c83baaff52268cfe029f1d34d4b0"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/figures/Figure_4_Initial_Findings.png",
+    "bytes": 117026,
+    "encoding": "base64",
+    "git_sha": "8edce8a5959397c9e6d47990216b4f5e5cdad634",
+    "sha256": "cdc72d66f4e63ce80e3ba12771cb878cad5c24cb176e9c8cea307cda35846240"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/figures/Figure_4_Initial_Findings.svg",
+    "bytes": 31644,
+    "encoding": "utf-8",
+    "git_sha": "c04fc782010e366a37616f4002353e099e5b968c",
+    "sha256": "709dcbd35a3c2a9f73b72b80446c9f1a4b417f7f103c0f168fe080d27d4992dc"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/make_report_figures.py",
+    "bytes": 3892,
+    "encoding": "utf-8",
+    "git_sha": "a9d2ad69e2fc612407f4315e7d0b8929d221a371",
+    "sha256": "1a80b54ef4a417f5a9efe6cca13526f2ee33bb728b9809fcce58cfd12f73ef2b"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/Member_B_Reproduce.ipynb",
+    "bytes": 2703,
+    "encoding": "utf-8",
+    "git_sha": "8859d381eeee1e778a7480b652fed314b479fb3f",
+    "sha256": "f743e2da9eeb94a5a207d7325ba63ab536721337c88b9a92a893f8353b9ba310"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/all_test_metrics.csv",
+    "bytes": 18886,
+    "encoding": "utf-8",
+    "git_sha": "469656dddd090f45808f98c6e7eeadb49ce46d23",
+    "sha256": "6e1b7b0d911170b17e0262b9a5a78a5f6f73f589e1113c0b5c37bbb366518d64"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/classical_execution.json",
+    "bytes": 72,
+    "encoding": "utf-8",
+    "git_sha": "b1f38ce0175484608c6dd167a33a087ecefb7a8b",
+    "sha256": "461309fb2f3c16a9ab3acde23e10f139b674ce5bec61aee7f5c55640947de9d4"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/classical_test_metrics.csv",
+    "bytes": 18314,
+    "encoding": "utf-8",
+    "git_sha": "376f696938819720fa65fdda0840ac2fd7066364",
+    "sha256": "0ef13d85fd87ef0f9a90fb5249b9a9dcd6bd5ee385f918dacad8615972df5099"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/classical_validation_metrics.csv",
+    "bytes": 16649,
+    "encoding": "utf-8",
+    "git_sha": "c7ba5c0e0da471021995d14ad94d6b0d6de9d349",
+    "sha256": "91bdcc003ed2e6d8251e5809af9e8b9a5aea3ee5d777048b95954bf4c102901e"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/environment.json",
+    "bytes": 390,
+    "encoding": "utf-8",
+    "git_sha": "4f255d9188c7444316a7b0306f1e876070932d87",
+    "sha256": "ccde36df3f1dd7570e4c10aa43a5c55e07860f8228d8bacae903fd82c2d73a01"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/fixed600_seed_summary.csv",
+    "bytes": 3961,
+    "encoding": "utf-8",
+    "git_sha": "14478a9604e1e01ebeb5ff3872d8993f4efeeaac",
+    "sha256": "8611bcb8dfbf92c5a66d1d3401ced2c46718b09e42eb8eed71deee9b6a281e17"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/fixed600_training_cell_counts.csv",
+    "bytes": 3722,
+    "encoding": "utf-8",
+    "git_sha": "17a6ddba743eb2c5f1617bfbdee4c6a51ca33fbc",
+    "sha256": "63a47486807bd63a9a2bd28827867718065bd11845a2379d657fd9e9d93649aa"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/independent_prediction_verification.csv",
+    "bytes": 3311,
+    "encoding": "utf-8",
+    "git_sha": "ef2b11b490a976d20cae39dc9b919f4bc882256e",
+    "sha256": "c3744655c990b1fdf08b3ae38351a190fac917cac2f893a34d4212e78b86c5eb"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/primary_test_metrics.csv",
+    "bytes": 2580,
+    "encoding": "utf-8",
+    "git_sha": "9940ba9763490592bf85fa380e1c3e9e700ca8ef",
+    "sha256": "53c0b890bdab7dc558c130be38f5af771094747e0efe7c745bef765c59c20e0b"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/README.md",
+    "bytes": 1557,
+    "encoding": "utf-8",
+    "git_sha": "c2f96f24b712d0bb762a8d4fecd29242b8c27de4",
+    "sha256": "0f9d20128da15b6227fd48f9df4b4922dba4920d0012ee247946d32840982791"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/selected_classical_settings.json",
+    "bytes": 1038,
+    "encoding": "utf-8",
+    "git_sha": "7d650b7a2245d922e5334f854394aeef5472dfe4",
+    "sha256": "b4dfb7e8e1f4458e6a77a043a8305dc741b3774692e2493dd71b9d2851f7528d"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/tiroberta_execution.json",
+    "bytes": 717,
+    "encoding": "utf-8",
+    "git_sha": "19f4f190c5a0d4cd698518981ddb6a817a81a011",
+    "sha256": "4fdf14b321fb5035731c4132da8456a27d72abdb9fe07a7e62d21359cac78e84"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/tiroberta_metrics.csv",
+    "bytes": 1850,
+    "encoding": "utf-8",
+    "git_sha": "6962c86d9e637ae56521033a194e339d7a2b91de",
+    "sha256": "ceae225f4741aa85da36a44a483b283fb6e27e6c671b274ef73cca9f4f3712b7"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/tiroberta_truncation.csv",
+    "bytes": 389,
+    "encoding": "utf-8",
+    "git_sha": "fc81e1f2534900193702c65627c58342d32bc782",
+    "sha256": "078e167b30d1f8a23b332d77bf96572a2d85b15eab31ff7fbaf0e7321cf537e8"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/validation_C_selection.csv",
+    "bytes": 144,
+    "encoding": "utf-8",
+    "git_sha": "b524d0d9d665550df3ecfb9d237637c320d1954d",
+    "sha256": "e3970a4db53a53a131d307b3f4f27306bebd3151613d99c685171aae766e10b2"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/verified_script_label_counts.csv",
+    "bytes": 270,
+    "encoding": "utf-8",
+    "git_sha": "8067f35b41ca35901cb395be0c5f64e0bad33bb6",
+    "sha256": "c86171fa7a2fa40882a0d3365dfb189e3ba9e738ab5f97ebf9b8efd4becdaf5e"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/outputs/verified_text_overlap.csv",
+    "bytes": 95,
+    "encoding": "utf-8",
+    "git_sha": "da7feaa47bdbf597300685589f45fcff9dc4b537",
+    "sha256": "f443493596cbf6bcb8f08a70ef653c9cede917ec2f92e716af342f6c51d178bb"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/provenance/data_download_receipt.json",
+    "bytes": 1118,
+    "encoding": "utf-8",
+    "git_sha": "a9fe9d62d20aadbec8eeed57d6825f6d8df6342f",
+    "sha256": "1b50fb09d637b6b358eb9483ee91861c7761cdaa15144b760a761434f751b814"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/provenance/model_download_verified.json",
+    "bytes": 274,
+    "encoding": "utf-8",
+    "git_sha": "d25a2631489ea2b38b5ac2baec8dc115b1eda163",
+    "sha256": "69b60d1695e93ae16270a2dca215aaada3b9331c2a1714118249e18fe6e2707d"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/provenance/model_revision.json",
+    "bytes": 117,
+    "encoding": "utf-8",
+    "git_sha": "c58f9187d7b2718101dd393d8eff16ad883e43ac",
+    "sha256": "869abab6044193a3ea15013fab1f27574afa4435cb4353cd56d88eda393f6d59"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/README.md",
+    "bytes": 6918,
+    "encoding": "utf-8",
+    "git_sha": "c5a37d58b13dc7f8e69b3f15101fbdfbd146ddeb",
+    "sha256": "0ced5cea8e3ce70ef42c7d104167d3c42180229316a492cca87225fbc10fe3f5"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/README_zh.md",
+    "bytes": 974,
+    "encoding": "utf-8",
+    "git_sha": "229825cf15559cf52392aa3afc51d96ae1f33adb",
+    "sha256": "fbe520cea1602a52e1a7da559d4bdbdbe848eb546e8d0b6cf895b12ed2567cd6"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/reports/Member_B_Report_Sections.docx",
+    "bytes": 281215,
+    "encoding": "base64",
+    "git_sha": "b128cc772ee5420aeb89139d8049a1f0b816c685",
+    "sha256": "bf821947a197eb52ae0c06f1b3f740e5e1eca2ced0827062bddcc598a8436f88"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/reports/Member_B_Sections.md",
+    "bytes": 6892,
+    "encoding": "utf-8",
+    "git_sha": "d287beab8f53c7d92d2fdb6353ed36e3feee90e8",
+    "sha256": "0975a33879cc996c5091f84e9cf6200962660dfa7e5e6d43b4ec5287e7f1ae15"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/requirements.txt",
+    "bytes": 190,
+    "encoding": "utf-8",
+    "git_sha": "0e3f6dc787eb0b7cf0df87950ffa429861d7de36",
+    "sha256": "9a995581c0ed867e0622466623011c3d8dc43c4f798f38dfe12e78784889b6de"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/run_models.py",
+    "bytes": 22907,
+    "encoding": "utf-8",
+    "git_sha": "c53fbc1b5150db27ef15b7cba789c5d007b9daa4",
+    "sha256": "5c49d80c728ef20c6745aae8d6b8166b84c815c0ff2256a0ff361dbb9c99de0b"
+  },
+  {
+    "path": "Tianxiang_Xiong/final_project_tiald/verify_results.py",
+    "bytes": 2670,
+    "encoding": "utf-8",
+    "git_sha": "04b11f6510e5445432a41cec440aa1ead643e60d",
+    "sha256": "ac32d65b6ed5e6fc3a9a07457d1078048175a221fed1ab1363ccaedaf028e7ef"
+  }
+]

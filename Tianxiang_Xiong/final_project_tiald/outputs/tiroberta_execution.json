@@ -1,0 +1,28 @@
+{
+  "model": {
+    "repository": "fgaim/tiroberta-abusiveness-detection",
+    "revision": "baa3af3aeec2d234799be5148d9b24ad8f3e833c"
+  },
+  "id2label": {
+    "0": "Abusive",
+    "1": "Not Abusive"
+  },
+  "positive_id": 0,
+  "max_length": 256,
+  "batch_size": 8,
+  "device": "cpu",
+  "torch_threads": 4,
+  "threshold": 0.5,
+  "input": "comment_clean",
+  "adaptation": "authors' fine-tuned checkpoint; no new fine-tuning",
+  "validation_policy": "descriptive; no parameter or threshold selection",
+  "attention": "eager",
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "status": "completed",
+  "seconds": 304.04
+}

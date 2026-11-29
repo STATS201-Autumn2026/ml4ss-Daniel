@@ -1,0 +1,10 @@
+split,script,abusive,not_abusive,total
+train,geez,4946,3469,8415
+train,latin,103,748,851
+train,mixed,1931,1120,3051
+validation,geez,190,166,356
+validation,latin,2,35,37
+validation,mixed,58,49,107
+test,geez,312,300,612
+test,latin,14,56,70
+test,mixed,124,94,218

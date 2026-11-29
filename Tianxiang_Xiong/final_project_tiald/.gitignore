@@ -1,0 +1,10 @@
+input/*.csv
+models/
+vendor/
+wheels/
+plot_cache/
+__pycache__/
+.venv/
+outputs/*predictions.csv
+outputs/*.joblib
+.ipynb_checkpoints/

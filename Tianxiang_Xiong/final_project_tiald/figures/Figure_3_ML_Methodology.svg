@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="482.4pt" height="156.96pt" viewBox="0 0 482.4 156.96" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T21:57:42.245881</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 156.96 
+L 482.4 156.96 
+L 482.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 3.6 38.16 
+L 478.8 38.16 
+Q 481.68 38.16 481.68 35.28 
+L 481.68 7.2 
+Q 481.68 4.32 478.8 4.32 
+L 3.6 4.32 
+Q 0.72 4.32 0.72 7.2 
+L 0.72 35.28 
+Q 0.72 38.16 3.6 38.16 
+z
+" clip-path="url(#pd2396695aa)" style="fill: #edf3f5; stroke: #55777e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 3.6 102.96 
+L 225.36 102.96 
+Q 228.24 102.96 228.24 100.08 
+L 228.24 55.44 
+Q 228.24 52.56 225.36 52.56 
+L 3.6 52.56 
+Q 0.72 52.56 0.72 55.44 
+L 0.72 100.08 
+Q 0.72 102.96 3.6 102.96 
+z
+" clip-path="url(#pd2396695aa)" style="fill: #edf3f5; stroke: #55777e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 255.6 102.96 
+L 478.8 102.96 
+Q 481.68 102.96 481.68 100.08 
+L 481.68 55.44 
+Q 481.68 52.56 478.8 52.56 
+L 255.6 52.56 
+Q 252.72 52.56 252.72 55.44 
+L 252.72 100.08 
+Q 252.72 102.96 255.6 102.96 
+z
+" clip-path="url(#pd2396695aa)" style="fill: #edf3f5; stroke: #55777e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 3.6 156.24 
+L 478.8 156.24 
+Q 481.68 156.24 481.68 153.36 
+L 481.68 119.52 
+Q 481.68 116.64 478.8 116.64 
+L 3.6 116.64 
+Q 0.72 116.64 0.72 119.52 
+L 0.72 153.36 
+Q 0.72 156.24 3.6 156.24 
+z
+" clip-path="url(#pd2396695aa)" style="fill: #edf3f5; stroke: #55777e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(151.403687 18.627631)">Train 12,317 / Validation 500 / Test 900</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(126.529187 28.929619)">Cleaned comment text -&gt; Abusive or Not Abusive</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(27.153312 69.996638)">Character TF-IDF + logistic regression</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(19.48425 80.298625)">Validation selects C; train-only sensitivity</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(21.424156 90.600613)">Latin weights 1/2/4; fixed 600-row ratios</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(296.626656 69.996638)">Authors' single-task TiRoBERTa</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(281.469656 80.298625)">Local CPU inference; max 256 tokens</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(323.462625 90.600613)">No new fine-tuning</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 115.2 40.159336 
+Q 115.2 46.081153 115.2 50.773133 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 117.1 46.973133 
+L 115.2 50.773133 
+L 113.3 46.973133 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 367.2 40.159336 
+Q 367.2 46.081153 367.2 50.773133 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 369.1 46.973133 
+L 367.2 50.773133 
+L 365.3 46.973133 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(139.882844 133.827631)">Same 900 test comments and threshold 0.5</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #18354a" transform="translate(80.606812 144.129619)">Accuracy / Macro-F1; script FPR/FNR + counts + 95% Wilson intervals</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 115.2 104.960391 
+Q 115.2 110.15969 115.2 114.129151 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 117.1 110.329151 
+L 115.2 114.129151 
+L 113.3 110.329151 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 367.2 104.960391 
+Q 367.2 110.15969 367.2 114.129151 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 369.1 110.329151 
+L 367.2 114.129151 
+L 365.3 110.329151 
+" style="fill: none; stroke: #55777e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd2396695aa">
+   <rect x="0" y="0" width="482.4" height="156.96"/>
+  </clipPath>
+ </defs>
+</svg>

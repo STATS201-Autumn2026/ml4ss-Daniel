@@ -1,0 +1,37 @@
+{
+  "repository": "DKU-STATS201-Autumn2026/Xinyu-Tianxiang-Shaoyu-tiald-script-fairness",
+  "revision": "a1e59391c864ee72d7d126ac8faf1966b4077cca",
+  "retrieved_at": "2026-11-29T10:33:06.141Z",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 6633,
+      "sha256": "d1ae256e47bf46849e05c12aeca6683af7867857c9d030f4296b5223d625852a"
+    },
+    {
+      "name": "train.csv",
+      "bytes": 3803190,
+      "sha256": "7fccffaa11d48ecd38628c4f59929b6bb5808487d36b12b0aa4abc2b0077b4d2"
+    },
+    {
+      "name": "validation.csv",
+      "bytes": 159942,
+      "sha256": "fd1612838687b61fd36ca323b283adc323f1c8f44bfe8bfc625b86830f8936b4"
+    },
+    {
+      "name": "test.csv",
+      "bytes": 334845,
+      "sha256": "e092a835c8d70e98384b40d14047445134ec4e48df7bc8b07db3caccef4a3b8f"
+    },
+    {
+      "name": "03_Script_Label_Crosstab.csv",
+      "bytes": 553,
+      "sha256": "0206f2cb8e4c229667998e5e1585ccf87fb23895e6fb6b7d5fc7ac6f8d399423"
+    },
+    {
+      "name": "Source_File_Manifest.csv",
+      "bytes": 441,
+      "sha256": "9f1a0cb8567b60260316aea823057d380c521256909af3bc602fbe2c243bd695"
+    }
+  ]
+}

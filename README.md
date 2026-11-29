@@ -4,6 +4,12 @@ Interactive computational tutorials for asking consequential social questions, c
 
 Instructor and maintainer: **Luyao (Sunshine) Zhang, Duke Kunshan University**.
 
+## Student project contribution
+
+[TiALD writing-system fairness — Member B experiments](Tianxiang_Xiong/final_project_tiald/README.md) · [Rerun notebook](Tianxiang_Xiong/final_project_tiald/Member_B_Reproduce.ipynb)
+
+Tianxiang Xiong's November 29 progress contribution compares TF-IDF + Logistic Regression and the authors' single-task TiRoBERTa, reports errors across three writing systems, and documents training-composition sensitivity, figures and reproducibility. It includes AI-assisted working report sections for team review.
+
 ## Start here
 
 ## Week 3 · Explanation and Prediction

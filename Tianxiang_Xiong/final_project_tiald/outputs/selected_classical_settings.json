@@ -1,0 +1,48 @@
+{
+  "selected_C": 2.0,
+  "selection": "highest overall validation macro-F1; ties smaller C",
+  "threshold": 0.5,
+  "vectorizer": {
+    "analyzer": "char",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "min_df": 2,
+    "max_features": 100000,
+    "sublinear_tf": true,
+    "lowercase": true
+  },
+  "vocabulary_size": 100000,
+  "classifier": {
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "weighting_grid": [
+    1,
+    2,
+    4
+  ],
+  "weighting_normalization": "within each true label, preserve original total weight",
+  "fixed_size_experiment": {
+    "n_train": 600,
+    "abusive": 340,
+    "not_abusive": 260,
+    "latin_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "seeds": [
+      13,
+      42,
+      77,
+      101,
+      202
+    ],
+    "replacement": false
+  },
+  "preprocessing": "source comment_clean unchanged; TF-IDF lowercases; Unicode script retained",
+  "test_selection": "none; all predeclared experimental conditions reported"
+}

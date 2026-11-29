@@ -1,0 +1,9 @@
+split,group,n,truncated_n,truncated_fraction,max_original_tokens
+validation,overall,500,5,0.01,544
+validation,geez,356,1,0.0028089887640449437,280
+validation,latin,37,0,0.0,112
+validation,mixed,107,4,0.037383177570093455,544
+test,overall,900,16,0.017777777777777778,1103
+test,geez,612,10,0.016339869281045753,1103
+test,latin,70,0,0.0,186
+test,mixed,218,6,0.027522935779816515,560
