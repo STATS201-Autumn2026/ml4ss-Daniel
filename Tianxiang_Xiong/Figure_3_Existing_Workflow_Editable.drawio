@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" type="device" version="24.7.17">
+  <diagram id="Figure_3_-_existing_workflow" name="Figure 3 - existing workflow">
+    <mxGraphModel dx="2014" dy="670" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2014" pageHeight="670" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="cell_1" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#EDF4F6;strokeColor=#557A84;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="3.0000" y="16.0000" width="2008.0000" height="142.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell_2" value="Train 12,317 / Validation 500 / Test 900&#10;Cleaned comment text -&gt; Abusive or Not Abusive" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=41;fontColor=#183447;fontStyle=0;strokeColor=none;fillColor=none;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40.0000" y="25.0000" width="1934.0000" height="120.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell_3" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#EDF4F6;strokeColor=#557A84;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="3.0000" y="220.0000" width="950.0000" height="210.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell_4" value="Character TF-IDF + logistic regression&#10;Validation selects C; train-only sensitivity&#10;Latin weights 1/2/4; fixed 600-row ratios" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=38;fontColor=#183447;fontStyle=0;strokeColor=none;fillColor=none;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="20.0000" y="230.0000" width="916.0000" height="190.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell_5" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#EDF4F6;strokeColor=#557A84;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1053.0000" y="220.0000" width="958.0000" height="210.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell_6" value="Authors’ single-task TiRoBERTa&#10;Local CPU inference; max 256 tokens&#10;No new fine-tuning" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=40;fontColor=#183447;fontStyle=0;strokeColor=none;fillColor=none;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1070.0000" y="230.0000" width="924.0000" height="190.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell_7" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#EDF4F6;strokeColor=#557A84;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="3.0000" y="486.0000" width="2008.0000" height="166.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="cell_8" value="Same 900 test comments and threshold 0.5&#10;Accuracy / Macro-F1; script FPR/FNR + counts + 95% Wilson intervals" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=40;fontColor=#183447;fontStyle=0;strokeColor=none;fillColor=none;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="35.0000" y="506.0000" width="1944.0000" height="126.0000" as="geometry"/>
+        </mxCell>
+        <mxCell id="line_9" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#557A84;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="479.0000" y="166.0000" as="sourcePoint"/>
+            <mxPoint x="479.0000" y="210.0000" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="line_10" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#557A84;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="479.0000" y="437.0000" as="sourcePoint"/>
+            <mxPoint x="479.0000" y="478.0000" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="line_11" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#557A84;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1530.0000" y="166.0000" as="sourcePoint"/>
+            <mxPoint x="1530.0000" y="210.0000" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="line_12" value="" style="edgeStyle=none;html=0;rounded=0;endArrow=open;endFill=0;strokeColor=#557A84;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1530.0000" y="437.0000" as="sourcePoint"/>
+            <mxPoint x="1530.0000" y="478.0000" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
