@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "sources": [
+    {
+      "file": "reports/Team4_Report_1206.pdf",
+      "source": "User-supplied STATS201_Progress_Report_and_Demo_1206.pdf; byte-for-byte copy",
+      "size_bytes": 894969,
+      "sha256": "9388767dfcf81488c248dd58eacdd8a94b88692fd19e7ff5f3d5c1f73dc7b8f1",
+      "git_blob_sha1": "56127e49d4643a04dc4c9aaff16d8868a4157763"
+    },
+    {
+      "file": "assets/Appendix_A_Method_Map.drawio",
+      "source": "User-supplied Appendix_A(1).drawio; byte-for-byte copy",
+      "size_bytes": 4845,
+      "sha256": "b0624af4f817b9104a35304900101303e73deb0a21fe28e6fa53f0271aad9994",
+      "git_blob_sha1": "57d4f18f31e5d160f923139bb33626705677deb6"
+    },
+    {
+      "file": "assets/Appendix_A_Method_Map.svg",
+      "source": "Preview rendered from the supplied draw.io source; source geometry/text retained",
+      "size_bytes": 6322,
+      "sha256": "7de819d04fe2b56f60d250f5cf57eebb3be2c368ce0f2a3a5346bdf73bc8ea46",
+      "git_blob_sha1": "802c9625c36d76ca7096735d74fa722383863ac3"
+    },
+    {
+      "file": "poster.png",
+      "source": "Canva thumbnail of selected design DAHc30gItK0, revision 37; preview only",
+      "size_bytes": 89136,
+      "sha256": "c0b792a480f6b74ca272b1d4688bf681644b9e4d05255798e9e698c7a6fad915",
+      "git_blob_sha1": "b881ecd6627498d64c412fd3bf370d77fb0a6db7"
+    },
+    {
+      "file": "assets/dku-signature-white.png",
+      "source": "DKU affiliation mark from instructor final-project-annotated-example template; logo rights retained by DKU",
+      "size_bytes": 27253,
+      "sha256": "b112babb71f4831ce2d3ec57da96188650abd1803c1b0b6616c5dd17f17c96c3",
+      "git_blob_sha1": "5dd2812fcfd5205cc9a8f63f8237a38074506fad"
+    }
+  ]
+}

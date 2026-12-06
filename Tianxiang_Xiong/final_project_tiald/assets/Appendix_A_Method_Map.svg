@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="827" height="960" viewBox="0 0 827 960">
+<title>Team 4 Appendix A: writing-system fairness audit and research revision</title>
+<desc>Rendered from the supplied editable draw.io source. Text, node positions, colors and connections are retained.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#536b73"/></marker></defs>
+<rect width="827" height="960" fill="white"/>
+<path d="M 405.0 145.0 V 183.0" fill="none" stroke="#536b73" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 405.0 290.0 V 328.0" fill="none" stroke="#536b73" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 405.0 435.0 V 473.0" fill="none" stroke="#536b73" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 405.0 580.0 V 618.0" fill="none" stroke="#536b73" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 405.0 725.0 V 763.0" fill="none" stroke="#536b73" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 720 817.5 H 775 V 92.5 H 720" fill="none" stroke="#536b73" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="794" y="455" transform="rotate(-90 794 455)" text-anchor="middle" fill="#536b73" font-family="Arial,Helvetica,sans-serif" font-size="12">Iterative inquiry</text>
+<rect x="90.0" y="40.0" width="630.0" height="105.0" rx="12" fill="#e3ebf2" stroke="#789098"/>
+<text x="405.0" y="77.35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="bold" fill="#172f36">Research Question</text>
+<text x="405.0" y="97.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">How does writing-system representation relate to algorithmic fairness?</text>
+<text x="405.0" y="117.85" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Can training-data interventions reduce subgroup error disparities?</text>
+<rect x="90.0" y="185.0" width="630.0" height="105.0" rx="12" fill="#f1f5f6" stroke="#789098"/>
+<text x="405.0" y="222.35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="bold" fill="#172f36">1. Data Representation Audit</text>
+<text x="405.0" y="242.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">TiALD | 13,717 comments | Unit: comment</text>
+<text x="405.0" y="262.85" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Ge’ez / Latin / Mixed: sample representation and label distributions</text>
+<rect x="90.0" y="330.0" width="630.0" height="105.0" rx="12" fill="#f1f5f6" stroke="#789098"/>
+<text x="405.0" y="357.225" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="bold" fill="#172f36">2. Algorithmic Fairness Audit</text>
+<text x="405.0" y="377.475" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Character TF-IDF + LR vs. single-task TiRoBERTa</text>
+<text x="405.0" y="397.725" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Subgroup FPR/FNR, Wilson intervals and overall Macro-F1</text>
+<text x="405.0" y="417.975" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Same 900 test comments</text>
+<rect x="90.0" y="475.0" width="630.0" height="105.0" rx="12" fill="#f1f5f6" stroke="#789098"/>
+<text x="405.0" y="512.35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="bold" fill="#172f36">3. Fairness Intervention &amp; Trade-off Analysis</text>
+<text x="405.0" y="532.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">LR-only sample weighting and fixed-size sampling</text>
+<text x="405.0" y="552.85" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Assess subgroup error disparities and overall performance trade-offs</text>
+<rect x="90.0" y="620.0" width="630.0" height="105.0" rx="12" fill="#f1f5f6" stroke="#789098"/>
+<text x="405.0" y="647.225" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="bold" fill="#172f36">Empirical Evidence</text>
+<text x="405.0" y="667.475" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Latin representation: 7.0% of comments</text>
+<text x="405.0" y="687.725" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">TiRoBERTa missed all 14 abusive Latin comments</text>
+<text x="405.0" y="707.975" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Weighting: no Latin error improvement; sampling: FNR–FPR trade-off</text>
+<rect x="90.0" y="765.0" width="630.0" height="105.0" rx="12" fill="#f1f5f6" stroke="#789098"/>
+<text x="405.0" y="802.35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="bold" fill="#172f36">Revision and Future Research</text>
+<text x="405.0" y="822.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Expand Latin coverage and validate subgroup labels</text>
+<text x="405.0" y="842.85" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.0" font-weight="normal" fill="#172f36">Controlled interventions on independent data; cross-script learning</text>
+<text x="405.0" y="905.645" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.0" font-weight="normal" fill="#536b73">Assumption: comparable label validity across scripts (unverified).</text>
+<text x="405.0" y="923.1949999999999" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.0" font-weight="normal" fill="#536b73">Script is a comment-level characteristic, not a proxy for user identity.</text>
+</svg>
