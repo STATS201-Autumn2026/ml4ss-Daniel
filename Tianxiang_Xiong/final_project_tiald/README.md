@@ -23,11 +23,11 @@
 
 ## Poster
 
-[![Team 4 poster preview: higher overall Macro-F1 coincides with missed Latin-script abuse. Click to open the editable team design.](poster.png)](https://www.canva.com/design/DAHc30gItK0/ImcMmLOvpcY2K-G8bPwZAw/edit)
+[![A0 exhibition poster: higher overall Macro-F1 coincides with missed Latin-script abuse. Click to open the actual poster PDF.](poster.png)](poster.pdf)
 
-**Editable team design:** [Open the selected Team 4 Canva poster](https://www.canva.com/design/DAHc30gItK0/ImcMmLOvpcY2K-G8bPwZAw/edit).
+[Open the A0 poster PDF](poster.pdf) · **Editable team design:** [Team 4 Canva poster](https://www.canva.com/design/DAHc30gItK0/ImcMmLOvpcY2K-G8bPwZAw/edit).
 
-The archived preview is the selected design's Canva thumbnail, not a print-resolution export. Its source canvas is 4494 × 3179 px, approximately A0 landscape proportions. The A0 PDF is not yet included; until it is available the preview opens Canva. Final PDF dimensions must be checked against 1189 × 841 mm.
+Both files are the team's supplied 6 December Canva exports, preserved without content changes. The one-page PDF measures approximately 1189 × 841 mm (A0 landscape); the PNG preview is 2048 × 1448 px. The preview opens the actual PDF.
 
 ## Table of contents
 
@@ -149,7 +149,7 @@ This is a public Appendix C summary. Identifiable reviewer records, handwritten 
 | Figures, findings and statements | Retain the measured results; clarify counts, Wilson intervals, pilot budgets and descriptive limits. | Report Figures 3/4; [primary metrics](outputs/primary_test_metrics.csv) and [pilot means](outputs/fixed600_seed_summary.csv). No multi-task execution or causal script effect is claimed. |
 | Appendices A-D | Use the supplied editable A; retain and develop B's six empirical directions. | C is summarized here without private identities. Individual D reflections and formal class review identifiers are not supplied in the report snapshot. |
 | Code, dataset and teaching unit | Retain the pinned pipeline and official splits for reproducibility; add a short reusable audit exercise. | [Teaching unit](docs/teaching_unit.md), [provenance](provenance/) and the existing verification script. A fresh-reader rerun remains a useful handoff check. |
-| Poster | Retain the supplied design and measured finding; use the report's contribution allocation here. | Team reconciliation of role credits and an A0 PDF/PNG export remain open. This README update does not edit the Canva design. |
+| Poster | Retain the supplied design and measured finding; use the report's contribution allocation here. | The supplied A0 PDF and PNG are embedded above and byte-checked. The role credits still need team reconciliation; this update does not edit the Canva design. |
 
 ## Learning and handoff
 
@@ -159,7 +159,12 @@ This is a public Appendix C summary. Identifiable reviewer records, handwritten 
 
 **Reusable teaching unit:** [When a better overall score hides subgroup failure](docs/teaching_unit.md). Intended learner: a student familiar with a confusion matrix. Activity: calculate Latin FPR/FNR and Macro-F1 for both classifiers, explain their opposing rankings, and evaluate the rebalancing claim. The unit includes numeric answers and an interpretation check using the existing CSVs; no model download is required.
 
-Individual Appendix D1/D2 reflections for all three authors must be completed by their respective authors in the class submission. D3 should contain exactly the GitHub A0 PDF URL and one editable team-design URL; the latter is linked above and the PDF export remains outstanding.
+Individual Appendix D1/D2 reflections belong to the respective authors' class submissions. The public summary above does not replace those individual reflections.
+
+**Appendix D3 poster links:**
+
+1. A0 poster PDF: https://github.com/STATS201-Autumn2026/ml4ss-Daniel/blob/main/Tianxiang_Xiong/final_project_tiald/poster.pdf
+2. Editable team design: https://www.canva.com/design/DAHc30gItK0/ImcMmLOvpcY2K-G8bPwZAw/edit
 
 ## Statements and references
 

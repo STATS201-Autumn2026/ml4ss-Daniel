@@ -23,18 +23,25 @@
       "git_blob_sha1": "802c9625c36d76ca7096735d74fa722383863ac3"
     },
     {
-      "file": "poster.png",
-      "source": "Canva thumbnail of selected design DAHc30gItK0, revision 37; preview only",
-      "size_bytes": 89136,
-      "sha256": "c0b792a480f6b74ca272b1d4688bf681644b9e4d05255798e9e698c7a6fad915",
-      "git_blob_sha1": "b881ecd6627498d64c412fd3bf370d77fb0a6db7"
-    },
-    {
       "file": "assets/dku-signature-white.png",
       "source": "DKU affiliation mark from instructor final-project-annotated-example template; logo rights retained by DKU",
       "size_bytes": 27253,
       "sha256": "b112babb71f4831ce2d3ec57da96188650abd1803c1b0b6616c5dd17f17c96c3",
       "git_blob_sha1": "5dd2812fcfd5205cc9a8f63f8237a38074506fad"
+    },
+    {
+      "file": "poster.pdf",
+      "source": "User-supplied Canva export from selected Team 4 poster; byte-for-byte copy",
+      "size_bytes": 171111,
+      "sha256": "b4d9cad1629a5399c301a3cc507cd731e157b15a1288d2f2dc907dc59285482e",
+      "git_blob_sha1": "a11cef131958cfe9aa84b2d9bf4af9b8a7af61ac"
+    },
+    {
+      "file": "poster.png",
+      "source": "User-supplied Canva export from selected Team 4 poster; byte-for-byte copy",
+      "size_bytes": 1274682,
+      "sha256": "7abd0fbdf0f8e13cf0ccc80efe298e7cf073ce484db5edb9fcd2f6342c120794",
+      "git_blob_sha1": "a1f694aaf35e69374b0cb345f19b57967d6ee7ce"
     }
   ]
 }
