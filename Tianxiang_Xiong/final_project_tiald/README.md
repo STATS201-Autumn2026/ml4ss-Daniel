@@ -27,7 +27,7 @@
 
 [Open the A0 poster PDF](poster.pdf) · **Editable team design:** [Team 4 Canva poster](https://www.canva.com/design/DAHc30gItK0/ImcMmLOvpcY2K-G8bPwZAw/edit).
 
-Both files are the team's supplied 6 December Canva exports, preserved without content changes. The one-page PDF measures approximately 1189 × 841 mm (A0 landscape); the PNG preview is 2048 × 1448 px. The preview opens the actual PDF.
+The poster was refreshed on 7 December 2026 from the team's supplied updated Canva PDF, preserved without content changes. The one-page PDF measures approximately 1189 × 841 mm (A0 landscape); the 2048 × 1449 px PNG preview is rendered from that PDF. The preview opens the actual PDF.
 
 ## Table of contents
 

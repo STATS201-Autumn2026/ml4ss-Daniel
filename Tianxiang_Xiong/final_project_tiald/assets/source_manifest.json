@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sources": [
     {
       "file": "reports/Team4_Report_1206.pdf",
@@ -31,17 +31,17 @@
     },
     {
       "file": "poster.pdf",
-      "source": "User-supplied Canva export from selected Team 4 poster; byte-for-byte copy",
-      "size_bytes": 171111,
-      "sha256": "b4d9cad1629a5399c301a3cc507cd731e157b15a1288d2f2dc907dc59285482e",
-      "git_blob_sha1": "a11cef131958cfe9aa84b2d9bf4af9b8a7af61ac"
+      "source": "User-supplied updated Canva export, received 7 December 2026; byte-for-byte copy",
+      "size_bytes": 771918,
+      "sha256": "699e899c10003cd5d1da0a4d8d233458d065320bdadddf38beeb37d929088ee4",
+      "git_blob_sha1": "c7740ceb1212142142c967f71fbe550f7c87c1e5"
     },
     {
       "file": "poster.png",
-      "source": "User-supplied Canva export from selected Team 4 poster; byte-for-byte copy",
-      "size_bytes": 1274682,
-      "sha256": "7abd0fbdf0f8e13cf0ccc80efe298e7cf073ce484db5edb9fcd2f6342c120794",
-      "git_blob_sha1": "a1f694aaf35e69374b0cb345f19b57967d6ee7ce"
+      "source": "Preview rendered from the updated user-supplied poster PDF",
+      "size_bytes": 601948,
+      "sha256": "782407c4da8532231c51f0227c7cfd39b14d561ae5a98d1bef4ce7e557949572",
+      "git_blob_sha1": "e13b4a3fc577e1b6f11c4b5e5e240030cd5cc935"
     }
   ]
 }
